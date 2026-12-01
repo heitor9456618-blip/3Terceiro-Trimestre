@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Exercicio 03 - Verificação de Acesso</title>
+</head>
+<body>
+    <main class="login-page">
+        <section class="access-card">
+            <div class="icon">🔒</div>
+            <h1>Verificação de Acesso</h1>
+            <p>
+                Digite sua idade para verificar se voce possui autorização para acessar a área restrita.
+            </p>
+            <div class="form-group">
+                <label for="idade">Idade do usuario</label>
+                <input id="idade" type="number" min="0" placeholder="Ex.: 18" />
+            </div>
+            <button id="btnVerificar"
+            type="button">Verificar</button>
+
+            <div id="mensagem" class="message">Aguardando Verificação....</div>
+        </section>
+    </main>
+    <script src="scripts.js"></script>
+</body>
+</html>

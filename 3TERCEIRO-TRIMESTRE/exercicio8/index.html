@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercicio 8 - Central de Atendimento</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="support-page">
+        <section class="support-card">
+            <div class="header-ara">
+                <span class="badge"> Atendimento Online</span>
+                <h1>Central de Atendimento</h1>
+                <p>Preencha os dados abaixo para registrar uma solicitação.</p>
+            </div>
+            <form  id="formAtendimento">
+                <label for="nome">Nome Completo</label>
+                <input id="nome" type="text" placeholder="Digite seu Nome"/>
+                <label for="email">E-mail</label>
+                <input id="email" type="email" placeholder="Dogote seu e-mail" />
+                <label for="motivo">Motivo do Contato</label>
+                <select  id="motivo">
+                    <option value="Suporte">Suporte Técnico</option>
+                    <option value="financeiro">Financeiro</option>
+                    <option value="duvidas">Duvidas gerais</option>
+                </select>
+
+                <button type="submit">Enviar solicitação</button>
+            </form> 
+            <div id="mensagemFinal" class="responde-card">
+                Sua mensagemde confirmação será exibida aqui.
+            </div>
+        </section>
+    </main>
+    <script src="/3TERCEIRO-TRIMESTRE/exercicio8/scripts.js"></script> 
+</body>
+</html>
